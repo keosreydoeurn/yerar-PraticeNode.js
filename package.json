@@ -1,9 +1,11 @@
 {
-  "name": "darika-kim-praticenode",
+  "name": "yerar-praticenode",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -12,7 +14,6 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1",
-    "mysql2": "^3.22.3",
-    "dev": "node index.js"
+    "mysql2": "^3.22.3"
   }
 }
